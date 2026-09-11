@@ -12,7 +12,7 @@ Rather than managing multiple copies of the same financial model through emails 
 
 Financial analysts frequently exchange Excel workbooks while creating valuation models, financial statements, forecasting models, and budgeting reports.
 
-This often results in multiple copies of  same workbook:
+This often results in the multiple copies of  same workbook: 
 
 ```text
 AsianPaints.xlsx
